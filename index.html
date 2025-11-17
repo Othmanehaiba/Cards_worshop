@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Cards_challenge</title>
+  </head>
+  <body>
+    <div class="form-container">
+      <h3>Generate Your CardID</h3>
+      <br />
+      <div class="input-user">
+        <label>Full Name:</label>
+        <input
+          type="text"
+          placeholder="Ex:Othmane Haiba"
+          id="fullname"
+          required
+        />
+      </div>
+      <div class="input-user">
+        <label>Birthday:</label>
+        <input type="date" id="birthday" required />
+      </div>
+      <div class="input-user">
+        <label>Adress:</label>
+        <input
+          type="text"
+          placeholder="Ex:1 rue 3 Qu ELworod"
+          id="adress"
+          required
+        />
+      </div>
+      <div class="input-user">
+        <label>City:</label>
+        <input type="text" placeholder="Ex:Errachidia" id="city" required />
+      </div>
+      <div class="input-user">
+        <label>Phone Number:</label>
+        <input type="number" placeholder="Ex:0631203494" id="phone" required />
+      </div>
+      <div class="input-user">
+        <label>Email:</label>
+        <input
+          type="email"
+          placeholder="Ex:test@gmail.com"
+          id="email"
+          required
+        />
+      </div>
+      <div class="input-user">
+        <label>Personal Image</label>
+        <input type="file" accept="image/*" id="image" required />
+        <img id="profilePic" class="profile-pic" width="100"/>
+      </div>
+      <button type="submit" id="submit">Ajouter</button>
+    </div>
+    <button id="ajouter">Ajouter</button>
+    <script src="main.js"></script>
+  </body>
+</html>
